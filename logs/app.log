@@ -1,0 +1,1535 @@
+2025-11-21 16:10:33 [INFO] __main__ - GUI started
+2025-11-21 16:34:09 [INFO] __main__ - 
+
+2025-11-21 16:34:09 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:34:10 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:34:10 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:34:10 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:34:10 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:34:10 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:34:10 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:34:10 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:34:10 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:34:10 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:34:10 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:34:10 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:34:10 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:34:10 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:34:10 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:34:10 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:34:10 [INFO] __main__ -   0. Exit
+2025-11-21 16:34:24 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:34:24 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:34:24 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:34:24 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:34:24 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:34:24 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:34:24 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:34:24 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:34:25 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:34:25 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:34:25 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:34:25 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:34:25 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:34:25 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:34:25 [INFO] __main__ - Total users: 5
+2025-11-21 16:34:33 [INFO] __main__ - 
+
+2025-11-21 16:34:33 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:34:33 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:34:33 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:34:33 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:34:33 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:34:33 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:34:33 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:34:33 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:34:33 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:34:33 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:34:33 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:34:33 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:34:33 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:34:33 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:34:33 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:34:33 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:34:33 [INFO] __main__ -   0. Exit
+2025-11-21 16:34:37 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:34:37 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:34:37 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:34:37 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:34:37 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:37 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:34:37 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:37 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:34:37 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:37 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:34:37 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:37 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:34:37 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:37 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:34:37 [INFO] __main__ - Total users: 5
+2025-11-21 16:34:37 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:34:37 [INFO] __main__ -   PHASE 1: SYMMETRIC ENCRYPTION (AES)
+2025-11-21 16:34:37 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:34:37 [INFO] __main__ - Created sample document: D:\dacs3101\Project_E\documents\business_report.txt
+2025-11-21 16:34:37 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:34:37 [INFO] __main__ -   Document Transfer with Symmetric Encryption
+2025-11-21 16:34:37 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:34:37 [INFO] __main__ - 
+1. Sara encrypts the document...
+2025-11-21 16:34:37 [INFO] __main__ - 
+2. Ahmed receives and decrypts the document...
+2025-11-21 16:34:37 [INFO] __main__ - 
+✓ Phase 1 Complete: Document successfully transferred with AES encryption!
+2025-11-21 16:34:45 [INFO] __main__ - 
+
+2025-11-21 16:34:45 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:34:45 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:34:45 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:34:45 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:34:45 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:34:45 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:34:45 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:34:45 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:34:45 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:34:45 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:34:45 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:34:45 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:34:45 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:34:45 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:34:45 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:34:45 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:34:45 [INFO] __main__ -   0. Exit
+2025-11-21 16:34:46 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:34:46 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:34:46 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:34:46 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:34:46 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:46 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:34:46 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:46 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:34:46 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:46 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:34:46 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:46 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:34:46 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:46 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:34:46 [INFO] __main__ - Total users: 5
+2025-11-21 16:34:46 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:34:46 [INFO] __main__ -   PHASE 2: HYBRID ENCRYPTION (AES + RSA)
+2025-11-21 16:34:46 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:34:46 [INFO] __main__ - Created employment contract: D:\dacs3101\Project_E\documents\employment_contract.txt
+2025-11-21 16:34:46 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:34:46 [INFO] __main__ -   Per-Recipient Key Protection
+2025-11-21 16:34:46 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:34:46 [INFO] __main__ - 
+1. Sara encrypts the contract specifically for Ahmed...
+2025-11-21 16:34:46 [INFO] __main__ -    - Generating fresh AES key for this document
+2025-11-21 16:34:46 [INFO] __main__ -    - Encrypting document with AES-256
+2025-11-21 16:34:46 [INFO] __main__ -    - Encrypting AES key with Ahmed's RSA public key
+2025-11-21 16:34:46 [INFO] __main__ - 
+2. Ahmed decrypts the contract...
+2025-11-21 16:34:46 [INFO] __main__ -    - Using his RSA private key to decrypt the AES key
+2025-11-21 16:34:46 [INFO] __main__ -    - Using the AES key to decrypt the document
+2025-11-21 16:34:46 [INFO] __main__ - 
+✓ Phase 2 Complete: Hybrid encryption successful!
+2025-11-21 16:34:46 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:34:46 [INFO] __main__ -   Security Test: Wrong Recipient
+2025-11-21 16:34:46 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:34:46 [INFO] __main__ - 
+Attempting to decrypt with wrong recipient (Manager 1)...
+2025-11-21 16:34:46 [INFO] __main__ - ✓ Security working: This document is not intended for this recipient
+2025-11-21 16:34:47 [INFO] __main__ - 
+
+2025-11-21 16:34:47 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:34:47 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:34:47 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:34:47 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:34:47 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:34:47 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:34:47 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:34:47 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:34:47 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:34:47 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:34:47 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:34:47 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:34:47 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:34:47 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:34:47 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:34:47 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:34:47 [INFO] __main__ -   0. Exit
+2025-11-21 16:34:50 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:34:50 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:34:50 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:34:50 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:34:50 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:50 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:34:50 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:50 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:34:50 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:50 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:34:50 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:50 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:34:50 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:34:50 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:34:50 [INFO] __main__ - Total users: 5
+2025-11-21 16:34:50 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:34:50 [INFO] __main__ -   PHASE 3: DIGITAL SIGNATURES AND INTEGRITY VERIFICATION
+2025-11-21 16:34:50 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:34:50 [INFO] __main__ - Created certificate: D:\dacs3101\Project_E\documents\certificate.txt
+2025-11-21 16:34:50 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:34:50 [INFO] __main__ -   Document Signing Process
+2025-11-21 16:34:50 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:34:50 [INFO] __main__ - 
+1. Sara signs the certificate...
+2025-11-21 16:34:50 [INFO] __main__ -    - Computing SHA-256 hash of the document
+2025-11-21 16:34:50 [INFO] __main__ -    - Signing the hash with Sara's RSA private key
+2025-11-21 16:34:50 [INFO] __main__ -    - Creating signature metadata with timestamp
+2025-11-21 16:34:50 [INFO] __main__ - 
+2. Verifying the signature...
+2025-11-21 16:34:50 [INFO] __main__ -    - Recomputing SHA-256 hash
+2025-11-21 16:34:50 [INFO] __main__ -    - Verifying signature with Sara's public key
+2025-11-21 16:34:50 [INFO] __main__ - 
+✓ Signature verified: Document is authentic and unmodified!
+2025-11-21 16:34:50 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:34:50 [INFO] __main__ -   Security Test: Tampering Detection
+2025-11-21 16:34:50 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:34:50 [INFO] __main__ - 
+1. Attempting to verify tampered document...
+2025-11-21 16:34:50 [INFO] __main__ - ✓ Tampering detected successfully!
+2025-11-21 16:34:58 [INFO] __main__ - 
+
+2025-11-21 16:34:58 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:34:58 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:34:58 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:34:58 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:34:58 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:34:58 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:34:58 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:34:58 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:34:58 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:34:58 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:34:58 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:34:58 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:34:58 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:34:58 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:34:58 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:34:58 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:34:58 [INFO] __main__ -   0. Exit
+2025-11-21 16:35:01 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:35:01 [INFO] __main__ -   RUNNING COMPLETE DEMONSTRATION SUITE
+2025-11-21 16:35:01 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:35:01 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:35:01 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:35:01 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:35:01 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:35:01 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:35:01 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:35:01 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:35:01 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:35:01 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:35:01 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:35:01 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:35:01 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:35:01 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:35:01 [INFO] __main__ - Total users: 5
+2025-11-21 16:35:01 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:35:01 [INFO] __main__ -   PHASE 1: SYMMETRIC ENCRYPTION (AES)
+2025-11-21 16:35:01 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:35:01 [INFO] __main__ - Created sample document: D:\dacs3101\Project_E\documents\business_report.txt
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Document Transfer with Symmetric Encryption
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+1. Sara encrypts the document...
+2025-11-21 16:35:01 [INFO] __main__ - 
+2. Ahmed receives and decrypts the document...
+2025-11-21 16:35:01 [INFO] __main__ - 
+✓ Phase 1 Complete: Document successfully transferred with AES encryption!
+2025-11-21 16:35:01 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:35:01 [INFO] __main__ -   PHASE 2: HYBRID ENCRYPTION (AES + RSA)
+2025-11-21 16:35:01 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:35:01 [INFO] __main__ - Created employment contract: D:\dacs3101\Project_E\documents\employment_contract.txt
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Per-Recipient Key Protection
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+1. Sara encrypts the contract specifically for Ahmed...
+2025-11-21 16:35:01 [INFO] __main__ -    - Generating fresh AES key for this document
+2025-11-21 16:35:01 [INFO] __main__ -    - Encrypting document with AES-256
+2025-11-21 16:35:01 [INFO] __main__ -    - Encrypting AES key with Ahmed's RSA public key
+2025-11-21 16:35:01 [INFO] __main__ - 
+2. Ahmed decrypts the contract...
+2025-11-21 16:35:01 [INFO] __main__ -    - Using his RSA private key to decrypt the AES key
+2025-11-21 16:35:01 [INFO] __main__ -    - Using the AES key to decrypt the document
+2025-11-21 16:35:01 [INFO] __main__ - 
+✓ Phase 2 Complete: Hybrid encryption successful!
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Security Test: Wrong Recipient
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+Attempting to decrypt with wrong recipient (Manager 1)...
+2025-11-21 16:35:01 [INFO] __main__ - ✓ Security working: This document is not intended for this recipient
+2025-11-21 16:35:01 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:35:01 [INFO] __main__ -   PHASE 3: DIGITAL SIGNATURES AND INTEGRITY VERIFICATION
+2025-11-21 16:35:01 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:35:01 [INFO] __main__ - Created certificate: D:\dacs3101\Project_E\documents\certificate.txt
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Document Signing Process
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+1. Sara signs the certificate...
+2025-11-21 16:35:01 [INFO] __main__ -    - Computing SHA-256 hash of the document
+2025-11-21 16:35:01 [INFO] __main__ -    - Signing the hash with Sara's RSA private key
+2025-11-21 16:35:01 [INFO] __main__ -    - Creating signature metadata with timestamp
+2025-11-21 16:35:01 [INFO] __main__ - 
+2. Verifying the signature...
+2025-11-21 16:35:01 [INFO] __main__ -    - Recomputing SHA-256 hash
+2025-11-21 16:35:01 [INFO] __main__ -    - Verifying signature with Sara's public key
+2025-11-21 16:35:01 [INFO] __main__ - 
+✓ Signature verified: Document is authentic and unmodified!
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Security Test: Tampering Detection
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+1. Attempting to verify tampered document...
+2025-11-21 16:35:01 [INFO] __main__ - ✓ Tampering detected successfully!
+2025-11-21 16:35:01 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:35:01 [INFO] __main__ -   PHASE 4: MULTI-SIGNATURE APPROVAL WORKFLOW
+2025-11-21 16:35:01 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:35:01 [INFO] __main__ - Created approval request: D:\dacs3101\Project_E\documents\budget_approval.txt
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Multi-Signature Process
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+1. Initializing multi-signature workflow...
+2025-11-21 16:35:01 [INFO] __main__ -    Required signers: manager1, manager2, manager3
+2025-11-21 16:35:01 [INFO] __main__ - 
+2. Collecting signatures from managers...
+2025-11-21 16:35:01 [INFO] __main__ - 
+   Signature 1/3: David Brown signing...
+2025-11-21 16:35:01 [INFO] __main__ -    → Signed successfully (1/3)
+2025-11-21 16:35:01 [INFO] __main__ - 
+   Signature 2/3: Emily Chen signing...
+2025-11-21 16:35:01 [INFO] __main__ -    → Signed successfully (2/3)
+2025-11-21 16:35:01 [INFO] __main__ - 
+   Signature 3/3: John Smith signing...
+2025-11-21 16:35:01 [INFO] __main__ -    → Signed successfully (3/3)
+2025-11-21 16:35:01 [INFO] __main__ - 
+   ✓ All required signatures collected!
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Verification of All Signatures
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+Verifying the complete signature chain...
+2025-11-21 16:35:01 [INFO] __main__ - 
+✓ Phase 4 Complete: All signatures verified!
+2025-11-21 16:35:01 [INFO] __main__ -   Document approved by all required managers
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Security Test: Unauthorized Signer
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+Attempting to add signature from unauthorized user (Sara)...
+2025-11-21 16:35:01 [INFO] __main__ - ✓ Security working: sara is not in the required signers list
+2025-11-21 16:35:01 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:35:01 [INFO] __main__ -   PHASE 5: COMPLETE INTEGRATED WORKFLOW
+2025-11-21 16:35:01 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:35:01 [INFO] __main__ - Created confidential document: D:\dacs3101\Project_E\documents\merger_brief.txt
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Complete Workflow: Sign + Encrypt + Send
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+1. Sara (CEO) signs the document...
+2025-11-21 16:35:01 [INFO] __main__ -    - Computing document hash
+2025-11-21 16:35:01 [INFO] __main__ -    - Creating digital signature
+2025-11-21 16:35:01 [INFO] __main__ - 
+2. Encrypting for specific recipient (Ahmed, Board Member)...
+2025-11-21 16:35:01 [INFO] __main__ -    - Generating fresh AES session key
+2025-11-21 16:35:01 [INFO] __main__ -    - Encrypting document with AES
+2025-11-21 16:35:01 [INFO] __main__ -    - Encrypting session key with Ahmed's public key
+2025-11-21 16:35:01 [INFO] __main__ - 
+3. Document package ready for secure transmission:
+2025-11-21 16:35:01 [INFO] __main__ -    ✓ Signed by: Sara Ahmed
+2025-11-21 16:35:01 [INFO] __main__ -    ✓ Encrypted for: Ahmed Ali
+2025-11-21 16:35:01 [INFO] __main__ -    ✓ Files: merger_brief.txt.enc, merger_brief.txt.key, merger_brief.txt.sig
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Recipient Side: Decrypt + Verify
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+4. Ahmed receives the package and verifies...
+2025-11-21 16:35:01 [INFO] __main__ -    - Decrypting with his private key
+2025-11-21 16:35:01 [INFO] __main__ -    - Verifying signature with Sara's public key
+2025-11-21 16:35:01 [INFO] __main__ -    - Checking document integrity
+2025-11-21 16:35:01 [INFO] __main__ - 
+✓ Phase 5 Complete: Full workflow successful!
+2025-11-21 16:35:01 [INFO] __main__ -   - Source authenticated (Sara)
+2025-11-21 16:35:01 [INFO] __main__ -   - Content integrity verified
+2025-11-21 16:35:01 [INFO] __main__ -   - Confidentiality maintained (encryption)
+2025-11-21 16:35:01 [INFO] __main__ -   - Non-repudiation ensured (digital signature)
+2025-11-21 16:35:01 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:35:01 [INFO] __main__ -   SECURITY TESTING: ATTACK SCENARIOS
+2025-11-21 16:35:01 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Testing: Man-in-the-Middle Attack
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - Scenario: Attacker intercepts and modifies encrypted document...
+2025-11-21 16:35:01 [INFO] __main__ - ✗ Attack succeeded: Tampered data accepted!
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Testing: Document Tampering Attack
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - Scenario: Attacker modifies signed document...
+2025-11-21 16:35:01 [INFO] __main__ - ✓ Attack prevented: Document modification detected!
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Testing: Unauthorized Recipient Attack
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - Scenario: Wrong recipient tries to decrypt document...
+2025-11-21 16:35:01 [INFO] __main__ - ✓ Attack prevented: Wrong recipient rejected!
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Testing: Replay Attack
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - Scenario: Attacker tries to replay/duplicate signatures...
+2025-11-21 16:35:01 [INFO] __main__ - ✓ Attack prevented: Duplicate signature rejected!
+2025-11-21 16:35:01 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:35:01 [INFO] __main__ -   Security Test Results
+2025-11-21 16:35:01 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:35:01 [INFO] __main__ - ✗ VULNERABLE: Man-in-the-Middle Attack
+2025-11-21 16:35:01 [INFO] __main__ - ✓ PROTECTED: Document Tampering Attack
+2025-11-21 16:35:01 [INFO] __main__ - ✓ PROTECTED: Unauthorized Recipient Attack
+2025-11-21 16:35:01 [INFO] __main__ - ✓ PROTECTED: Replay Attack
+2025-11-21 16:35:01 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:35:01 [INFO] __main__ -   ALL DEMONSTRATIONS COMPLETED SUCCESSFULLY!
+2025-11-21 16:35:01 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:35:04 [INFO] __main__ - 
+
+2025-11-21 16:35:04 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:35:04 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:35:04 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:35:04 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:35:04 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:35:04 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:35:04 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:35:04 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:35:04 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:35:04 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:35:04 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:35:04 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:35:04 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:35:04 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:35:04 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:35:04 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:35:04 [INFO] __main__ -   0. Exit
+2025-11-21 16:35:05 [INFO] __main__ - 
+Launching GUI Application...
+2025-11-21 16:35:05 [INFO] phase6_gui - GUI started
+2025-11-21 16:35:11 [INFO] __main__ - 
+
+2025-11-21 16:35:11 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:35:11 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:35:11 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:35:11 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:35:11 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:35:11 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:35:11 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:35:11 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:35:11 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:35:11 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:35:11 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:35:11 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:35:11 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:35:11 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:35:11 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:35:11 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:35:11 [INFO] __main__ -   0. Exit
+2025-11-21 16:35:14 [INFO] __main__ - 
+Launching GUI Application...
+2025-11-21 16:35:14 [INFO] phase6_gui - GUI started
+2025-11-21 16:35:22 [INFO] __main__ - 
+
+2025-11-21 16:35:22 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:35:22 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:35:22 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:35:22 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:35:22 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:35:22 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:35:22 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:35:22 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:35:22 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:35:22 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:35:22 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:35:22 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:35:22 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:35:22 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:35:22 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:35:22 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:35:22 [INFO] __main__ -   0. Exit
+2025-11-21 16:35:26 [INFO] __main__ - 
+Launching GUI Application...
+2025-11-21 16:35:26 [INFO] phase6_gui - GUI started
+2025-11-21 16:38:02 [INFO] __main__ - 
+
+2025-11-21 16:38:02 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:38:02 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:38:02 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:38:02 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:38:02 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:38:02 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:38:02 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:38:02 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:38:02 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:38:02 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:38:02 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:38:02 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:38:02 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:38:02 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:38:02 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:38:02 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:38:02 [INFO] __main__ -   0. Exit
+2025-11-21 16:38:47 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:38:47 [INFO] __main__ -   RUNNING COMPLETE DEMONSTRATION SUITE
+2025-11-21 16:38:47 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:38:47 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:38:47 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:38:47 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:38:47 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:39:03 [INFO] __main__ - 
+
+2025-11-21 16:39:03 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:39:03 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:39:03 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:39:03 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:39:03 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:39:03 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:39:03 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:39:03 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:39:03 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:39:03 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:39:03 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:39:03 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:39:03 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:39:03 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:39:03 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:39:03 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:39:03 [INFO] __main__ -   0. Exit
+2025-11-21 16:39:04 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:39:04 [INFO] __main__ -   RUNNING COMPLETE DEMONSTRATION SUITE
+2025-11-21 16:39:04 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:39:04 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:39:04 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:39:04 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:39:04 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:39:04 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:39:04 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:39:04 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:39:04 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:39:04 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:39:04 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:39:04 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:39:04 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:39:04 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:39:04 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:39:04 [INFO] __main__ - Total users: 5
+2025-11-21 16:39:04 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:39:04 [INFO] __main__ -   PHASE 1: SYMMETRIC ENCRYPTION (AES)
+2025-11-21 16:39:04 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:39:04 [INFO] __main__ - Created sample document: D:\dacs3101\Project_E\documents\business_report.txt
+2025-11-21 16:39:04 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:39:04 [INFO] __main__ -   Document Transfer with Symmetric Encryption
+2025-11-21 16:39:04 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:39:04 [INFO] __main__ - 
+1. Sara encrypts the document...
+2025-11-21 16:39:04 [INFO] __main__ - 
+2. Ahmed receives and decrypts the document...
+2025-11-21 16:39:04 [INFO] __main__ - 
+✓ Phase 1 Complete: Document successfully transferred with AES encryption!
+2025-11-21 16:39:04 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:39:04 [INFO] __main__ -   PHASE 2: HYBRID ENCRYPTION (AES + RSA)
+2025-11-21 16:39:04 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:39:04 [INFO] __main__ - Created employment contract: D:\dacs3101\Project_E\documents\employment_contract.txt
+2025-11-21 16:39:04 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:39:04 [INFO] __main__ -   Per-Recipient Key Protection
+2025-11-21 16:39:04 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:39:04 [INFO] __main__ - 
+1. Sara encrypts the contract specifically for Ahmed...
+2025-11-21 16:39:04 [INFO] __main__ -    - Generating fresh AES key for this document
+2025-11-21 16:39:04 [INFO] __main__ -    - Encrypting document with AES-256
+2025-11-21 16:39:04 [INFO] __main__ -    - Encrypting AES key with Ahmed's RSA public key
+2025-11-21 16:39:54 [INFO] __main__ - 
+
+2025-11-21 16:39:54 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:39:54 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:39:54 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:39:54 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:39:54 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:39:54 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:39:54 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:39:54 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:39:54 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:39:54 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:39:54 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:39:54 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:39:54 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:39:54 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:39:54 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:39:54 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:39:54 [INFO] __main__ -   0. Exit
+2025-11-21 16:39:58 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:39:58 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:39:58 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:39:58 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:39:58 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:39:58 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:39:58 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:39:58 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:39:58 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:39:58 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:39:58 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:39:58 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:39:58 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:39:58 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:39:58 [INFO] __main__ - Total users: 5
+2025-11-21 16:39:59 [INFO] __main__ - 
+
+2025-11-21 16:39:59 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:39:59 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:39:59 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:39:59 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:39:59 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:39:59 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:39:59 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:39:59 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:39:59 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:39:59 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:39:59 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:39:59 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:39:59 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:39:59 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:39:59 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:39:59 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:39:59 [INFO] __main__ -   0. Exit
+2025-11-21 16:40:00 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:40:00 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:40:00 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:40:00 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:40:00 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:40:00 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:40:00 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:40:00 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:40:00 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:40:00 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:40:00 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:40:00 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:40:00 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:40:00 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:40:00 [INFO] __main__ - Total users: 5
+2025-11-21 16:40:00 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:40:00 [INFO] __main__ -   PHASE 1: SYMMETRIC ENCRYPTION (AES)
+2025-11-21 16:40:00 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:40:00 [INFO] __main__ - Created sample document: D:\dacs3101\Project_E\documents\business_report.txt
+2025-11-21 16:40:00 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:40:00 [INFO] __main__ -   Document Transfer with Symmetric Encryption
+2025-11-21 16:40:00 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:40:00 [INFO] __main__ - 
+1. Sara encrypts the document...
+2025-11-21 16:40:00 [INFO] __main__ - 
+2. Ahmed receives and decrypts the document...
+2025-11-21 16:40:01 [INFO] __main__ - 
+✓ Phase 1 Complete: Document successfully transferred with AES encryption!
+2025-11-21 16:40:01 [INFO] __main__ - 
+
+2025-11-21 16:40:01 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:40:01 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:40:01 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:40:01 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:40:01 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:40:01 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:40:01 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:40:01 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:40:01 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:40:01 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:40:01 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:40:01 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:40:01 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:40:01 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:40:01 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:40:01 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:40:01 [INFO] __main__ -   0. Exit
+2025-11-21 16:40:02 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:40:02 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:40:02 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:40:02 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:40:02 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:40:02 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:40:02 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:40:02 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:40:02 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:40:02 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:40:02 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:40:02 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:40:02 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:40:02 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:40:02 [INFO] __main__ - Total users: 5
+2025-11-21 16:40:02 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:40:02 [INFO] __main__ -   PHASE 2: HYBRID ENCRYPTION (AES + RSA)
+2025-11-21 16:40:02 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:40:02 [INFO] __main__ - Created employment contract: D:\dacs3101\Project_E\documents\employment_contract.txt
+2025-11-21 16:40:02 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:40:02 [INFO] __main__ -   Per-Recipient Key Protection
+2025-11-21 16:40:02 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:40:02 [INFO] __main__ - 
+1. Sara encrypts the contract specifically for Ahmed...
+2025-11-21 16:40:02 [INFO] __main__ -    - Generating fresh AES key for this document
+2025-11-21 16:40:02 [INFO] __main__ -    - Encrypting document with AES-256
+2025-11-21 16:40:02 [INFO] __main__ -    - Encrypting AES key with Ahmed's RSA public key
+2025-11-21 16:51:06 [INFO] __main__ - 
+
+2025-11-21 16:51:06 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:51:06 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:51:06 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:51:06 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:51:06 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:51:06 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:51:06 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:51:06 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:51:06 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:51:06 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:51:06 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:51:06 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:51:06 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:51:06 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:51:06 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:51:06 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:51:06 [INFO] __main__ -   0. Exit
+2025-11-21 16:51:08 [INFO] __main__ - 
+Launching GUI Application...
+2025-11-21 16:51:08 [INFO] phase6_gui - GUI started
+2025-11-21 16:51:12 [INFO] __main__ - 
+
+2025-11-21 16:51:12 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:51:12 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:51:12 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:51:12 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:51:12 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:51:12 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:51:12 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:51:12 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:51:12 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:51:12 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:51:12 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:51:13 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:51:13 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:51:13 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:51:13 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:51:13 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:51:13 [INFO] __main__ -   0. Exit
+2025-11-21 16:51:13 [INFO] __main__ - 
+✗ Invalid choice. Please try again.
+2025-11-21 16:51:20 [INFO] __main__ - 
+
+2025-11-21 16:51:20 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:51:20 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:51:20 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:51:20 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:51:20 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:51:20 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:51:20 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:51:20 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:51:20 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:51:20 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:51:20 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:51:20 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:51:20 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:51:20 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:51:20 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:51:20 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:51:20 [INFO] __main__ -   0. Exit
+2025-11-21 16:51:29 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:51:29 [INFO] __main__ -   RUNNING COMPLETE DEMONSTRATION SUITE
+2025-11-21 16:51:29 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:51:29 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:51:29 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:51:29 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:51:29 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:51:29 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:51:29 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:51:30 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:51:30 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:51:30 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:51:30 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:51:30 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:51:30 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:51:30 [INFO] __main__ -   → User already exists, loaded successfully
+2025-11-21 16:51:30 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:51:30 [INFO] __main__ - Total users: 5
+2025-11-21 16:51:30 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:51:30 [INFO] __main__ -   PHASE 1: SYMMETRIC ENCRYPTION (AES)
+2025-11-21 16:51:30 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:51:30 [INFO] __main__ - Created sample document: D:\dacs3101\Project_E\documents\business_report.txt
+2025-11-21 16:51:30 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:51:30 [INFO] __main__ -   Document Transfer with Symmetric Encryption
+2025-11-21 16:51:30 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:51:30 [INFO] __main__ - 
+1. Sara encrypts the document...
+2025-11-21 16:51:30 [INFO] __main__ - 
+2. Ahmed receives and decrypts the document...
+2025-11-21 16:51:30 [INFO] __main__ - 
+✓ Phase 1 Complete: Document successfully transferred with AES encryption!
+2025-11-21 16:51:30 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:51:30 [INFO] __main__ -   PHASE 2: HYBRID ENCRYPTION (AES + RSA)
+2025-11-21 16:51:30 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:51:30 [INFO] __main__ - Created employment contract: D:\dacs3101\Project_E\documents\employment_contract.txt
+2025-11-21 16:51:30 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:51:30 [INFO] __main__ -   Per-Recipient Key Protection
+2025-11-21 16:51:30 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:51:30 [INFO] __main__ - 
+1. Sara encrypts the contract specifically for Ahmed...
+2025-11-21 16:51:30 [INFO] __main__ -    - Generating fresh AES key for this document
+2025-11-21 16:51:30 [INFO] __main__ -    - Encrypting document with AES-256
+2025-11-21 16:51:30 [INFO] __main__ -    - Encrypting AES key with Ahmed's RSA public key
+2025-11-21 16:52:09 [INFO] __main__ - 
+
+2025-11-21 16:52:09 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:52:09 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:52:09 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:52:09 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:52:09 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:52:09 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:52:09 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:52:09 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:52:09 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:52:09 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:52:09 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:52:09 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:52:09 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:52:09 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:52:09 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:52:09 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:52:09 [INFO] __main__ -   0. Exit
+2025-11-21 16:52:16 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:52:16 [INFO] __main__ -   RUNNING COMPLETE DEMONSTRATION SUITE
+2025-11-21 16:52:16 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:52:16 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:52:16 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:52:16 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:52:16 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:52:20 [INFO] __main__ - 
+
+2025-11-21 16:52:20 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:52:20 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:52:20 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:52:20 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:52:20 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:52:20 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:52:20 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:52:20 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:52:20 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:52:20 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:52:20 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:52:20 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:52:20 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:52:20 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:52:20 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:52:20 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:52:20 [INFO] __main__ -   0. Exit
+2025-11-21 16:52:22 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:52:22 [INFO] __main__ -   RUNNING COMPLETE DEMONSTRATION SUITE
+2025-11-21 16:52:22 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:52:22 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:52:22 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:52:22 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:52:22 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:53:37 [INFO] __main__ - 
+
+2025-11-21 16:53:37 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:53:37 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:53:37 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:53:37 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:53:37 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:53:37 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:53:37 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:53:37 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:53:37 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:53:37 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:53:37 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:53:37 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:53:37 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:53:37 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:53:37 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:53:37 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:53:37 [INFO] __main__ -   0. Exit
+2025-11-21 16:53:42 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:53:42 [INFO] __main__ -   RUNNING COMPLETE DEMONSTRATION SUITE
+2025-11-21 16:53:42 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:53:42 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:53:42 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:53:42 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:53:42 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:53:43 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:53:43 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:53:43 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:53:43 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:53:43 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:53:43 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:53:43 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:53:43 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:53:43 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:53:43 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:53:43 [INFO] __main__ - Total users: 5
+2025-11-21 16:53:43 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:53:43 [INFO] __main__ -   PHASE 1: SYMMETRIC ENCRYPTION (AES)
+2025-11-21 16:53:43 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:53:43 [INFO] __main__ - Created sample document: D:\dacs3101\Project_E\documents\business_report.txt
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Document Transfer with Symmetric Encryption
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - 
+1. Sara encrypts the document...
+2025-11-21 16:53:43 [INFO] __main__ - 
+2. Ahmed receives and decrypts the document...
+2025-11-21 16:53:43 [INFO] __main__ - 
+✓ Phase 1 Complete: Document successfully transferred with AES encryption!
+2025-11-21 16:53:43 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:53:43 [INFO] __main__ -   PHASE 2: HYBRID ENCRYPTION (AES + RSA)
+2025-11-21 16:53:43 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:53:43 [INFO] __main__ - Created employment contract: D:\dacs3101\Project_E\documents\employment_contract.txt
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Per-Recipient Key Protection
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - 
+1. Sara encrypts the contract specifically for Ahmed...
+2025-11-21 16:53:43 [INFO] __main__ -    - Generating fresh AES key for this document
+2025-11-21 16:53:43 [INFO] __main__ -    - Encrypting document with AES-256
+2025-11-21 16:53:43 [INFO] __main__ -    - Encrypting AES key with Ahmed's RSA public key
+2025-11-21 16:53:43 [INFO] __main__ - 
+2. Ahmed decrypts the contract...
+2025-11-21 16:53:43 [INFO] __main__ -    - Using his RSA private key to decrypt the AES key
+2025-11-21 16:53:43 [INFO] __main__ -    - Using the AES key to decrypt the document
+2025-11-21 16:53:43 [INFO] __main__ - 
+✓ Phase 2 Complete: Hybrid encryption successful!
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Security Test: Wrong Recipient
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - 
+Attempting to decrypt with wrong recipient (Manager 1)...
+2025-11-21 16:53:43 [INFO] __main__ - ✓ Security working: This document is not intended for this recipient
+2025-11-21 16:53:43 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:53:43 [INFO] __main__ -   PHASE 3: DIGITAL SIGNATURES AND INTEGRITY VERIFICATION
+2025-11-21 16:53:43 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:53:43 [INFO] __main__ - Created certificate: D:\dacs3101\Project_E\documents\certificate.txt
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Document Signing Process
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - 
+1. Sara signs the certificate...
+2025-11-21 16:53:43 [INFO] __main__ -    - Computing SHA-256 hash of the document
+2025-11-21 16:53:43 [INFO] __main__ -    - Signing the hash with Sara's RSA private key
+2025-11-21 16:53:43 [INFO] __main__ -    - Creating signature metadata with timestamp
+2025-11-21 16:53:43 [INFO] __main__ - 
+2. Verifying the signature...
+2025-11-21 16:53:43 [INFO] __main__ -    - Recomputing SHA-256 hash
+2025-11-21 16:53:43 [INFO] __main__ -    - Verifying signature with Sara's public key
+2025-11-21 16:53:43 [INFO] __main__ - 
+✓ Signature verified: Document is authentic and unmodified!
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Security Test: Tampering Detection
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - 
+1. Attempting to verify tampered document...
+2025-11-21 16:53:43 [INFO] __main__ - ✓ Tampering detected successfully!
+2025-11-21 16:53:43 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:53:43 [INFO] __main__ -   PHASE 4: MULTI-SIGNATURE APPROVAL WORKFLOW
+2025-11-21 16:53:43 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:53:43 [INFO] __main__ - Created approval request: D:\dacs3101\Project_E\documents\budget_approval.txt
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Multi-Signature Process
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - 
+1. Initializing multi-signature workflow...
+2025-11-21 16:53:43 [INFO] __main__ -    Required signers: manager1, manager2, manager3
+2025-11-21 16:53:43 [INFO] __main__ - 
+2. Collecting signatures from managers...
+2025-11-21 16:53:43 [INFO] __main__ - 
+   Signature 1/3: David Brown signing...
+2025-11-21 16:53:43 [INFO] __main__ -    → Signed successfully (1/3)
+2025-11-21 16:53:43 [INFO] __main__ - 
+   Signature 2/3: Emily Chen signing...
+2025-11-21 16:53:43 [INFO] __main__ -    → Signed successfully (2/3)
+2025-11-21 16:53:43 [INFO] __main__ - 
+   Signature 3/3: John Smith signing...
+2025-11-21 16:53:43 [INFO] __main__ -    → Signed successfully (3/3)
+2025-11-21 16:53:43 [INFO] __main__ - 
+   ✓ All required signatures collected!
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Verification of All Signatures
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - 
+Verifying the complete signature chain...
+2025-11-21 16:53:43 [INFO] __main__ - 
+✓ Phase 4 Complete: All signatures verified!
+2025-11-21 16:53:43 [INFO] __main__ -   Document approved by all required managers
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Security Test: Unauthorized Signer
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - 
+Attempting to add signature from unauthorized user (Sara)...
+2025-11-21 16:53:43 [INFO] __main__ - ✓ Security working: sara is not in the required signers list
+2025-11-21 16:53:43 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:53:43 [INFO] __main__ -   PHASE 5: COMPLETE INTEGRATED WORKFLOW
+2025-11-21 16:53:43 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:53:43 [INFO] __main__ - Created confidential document: D:\dacs3101\Project_E\documents\merger_brief.txt
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Complete Workflow: Sign + Encrypt + Send
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - 
+1. Sara (CEO) signs the document...
+2025-11-21 16:53:43 [INFO] __main__ -    - Computing document hash
+2025-11-21 16:53:43 [INFO] __main__ -    - Creating digital signature
+2025-11-21 16:53:43 [INFO] __main__ - 
+2. Encrypting for specific recipient (Ahmed, Board Member)...
+2025-11-21 16:53:43 [INFO] __main__ -    - Generating fresh AES session key
+2025-11-21 16:53:43 [INFO] __main__ -    - Encrypting document with AES
+2025-11-21 16:53:43 [INFO] __main__ -    - Encrypting session key with Ahmed's public key
+2025-11-21 16:53:43 [INFO] __main__ - 
+3. Document package ready for secure transmission:
+2025-11-21 16:53:43 [INFO] __main__ -    ✓ Signed by: Sara Ahmed
+2025-11-21 16:53:43 [INFO] __main__ -    ✓ Encrypted for: Ahmed Ali
+2025-11-21 16:53:43 [INFO] __main__ -    ✓ Files: merger_brief.txt.enc, merger_brief.txt.key, merger_brief.txt.sig
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Recipient Side: Decrypt + Verify
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - 
+4. Ahmed receives the package and verifies...
+2025-11-21 16:53:43 [INFO] __main__ -    - Decrypting with his private key
+2025-11-21 16:53:43 [INFO] __main__ -    - Verifying signature with Sara's public key
+2025-11-21 16:53:43 [INFO] __main__ -    - Checking document integrity
+2025-11-21 16:53:43 [INFO] __main__ - 
+✓ Phase 5 Complete: Full workflow successful!
+2025-11-21 16:53:43 [INFO] __main__ -   - Source authenticated (Sara)
+2025-11-21 16:53:43 [INFO] __main__ -   - Content integrity verified
+2025-11-21 16:53:43 [INFO] __main__ -   - Confidentiality maintained (encryption)
+2025-11-21 16:53:43 [INFO] __main__ -   - Non-repudiation ensured (digital signature)
+2025-11-21 16:53:43 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:53:43 [INFO] __main__ -   SECURITY TESTING: ATTACK SCENARIOS
+2025-11-21 16:53:43 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Testing: Man-in-the-Middle Attack
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - Scenario: Attacker intercepts and modifies encrypted document...
+2025-11-21 16:53:43 [INFO] __main__ - ✗ Attack succeeded: Tampered data accepted!
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Testing: Document Tampering Attack
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - Scenario: Attacker modifies signed document...
+2025-11-21 16:53:43 [INFO] __main__ - ✓ Attack prevented: Document modification detected!
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Testing: Unauthorized Recipient Attack
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - Scenario: Wrong recipient tries to decrypt document...
+2025-11-21 16:53:43 [INFO] __main__ - ✓ Attack prevented: Wrong recipient rejected!
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Testing: Replay Attack
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - Scenario: Attacker tries to replay/duplicate signatures...
+2025-11-21 16:53:43 [INFO] __main__ - ✓ Attack prevented: Duplicate signature rejected!
+2025-11-21 16:53:43 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:53:43 [INFO] __main__ -   Security Test Results
+2025-11-21 16:53:43 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:53:43 [INFO] __main__ - ✗ VULNERABLE: Man-in-the-Middle Attack
+2025-11-21 16:53:43 [INFO] __main__ - ✓ PROTECTED: Document Tampering Attack
+2025-11-21 16:53:43 [INFO] __main__ - ✓ PROTECTED: Unauthorized Recipient Attack
+2025-11-21 16:53:43 [INFO] __main__ - ✓ PROTECTED: Replay Attack
+2025-11-21 16:53:43 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:53:43 [INFO] __main__ -   ALL DEMONSTRATIONS COMPLETED SUCCESSFULLY!
+2025-11-21 16:53:43 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:53:45 [INFO] __main__ - 
+
+2025-11-21 16:53:45 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:53:45 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:53:45 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:53:45 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:53:45 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:53:45 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:53:45 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:53:45 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:53:45 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:53:45 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:53:45 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:53:45 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:53:45 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:53:45 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:53:45 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:53:45 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:53:45 [INFO] __main__ -   0. Exit
+2025-11-21 16:54:16 [INFO] __main__ - 
+
+2025-11-21 16:54:16 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:54:16 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:54:16 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:54:16 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:54:16 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:54:16 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:54:16 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:54:16 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:54:16 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:54:16 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:54:16 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:54:16 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:54:16 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:54:16 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:54:16 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:54:16 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:54:16 [INFO] __main__ -   0. Exit
+2025-11-21 16:54:19 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:54:19 [INFO] __main__ -   RUNNING COMPLETE DEMONSTRATION SUITE
+2025-11-21 16:54:19 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:54:19 [INFO] __main__ -   DEMO: USER REGISTRATION AND KEY GENERATION
+2025-11-21 16:54:19 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:54:19 [INFO] __main__ - Registering user: Sara Ahmed...
+2025-11-21 16:54:19 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:54:19 [INFO] __main__ - Registering user: Ahmed Ali...
+2025-11-21 16:54:19 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:54:19 [INFO] __main__ - Registering user: David Brown...
+2025-11-21 16:54:19 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:54:19 [INFO] __main__ - Registering user: Emily Chen...
+2025-11-21 16:54:19 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:54:19 [INFO] __main__ - Registering user: John Smith...
+2025-11-21 16:54:19 [INFO] __main__ -   → User registered with new RSA key pair
+2025-11-21 16:54:19 [INFO] __main__ - 
+✓ All users registered successfully!
+2025-11-21 16:54:19 [INFO] __main__ - Total users: 5
+2025-11-21 16:54:19 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:54:19 [INFO] __main__ -   PHASE 1: SYMMETRIC ENCRYPTION (AES)
+2025-11-21 16:54:19 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:54:19 [INFO] __main__ - Created sample document: D:\dacs3101\Project_E\documents\business_report.txt
+2025-11-21 16:54:19 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:19 [INFO] __main__ -   Document Transfer with Symmetric Encryption
+2025-11-21 16:54:19 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+1. Sara encrypts the document...
+2025-11-21 16:54:19 [INFO] __main__ - 
+2. Ahmed receives and decrypts the document...
+2025-11-21 16:54:19 [INFO] __main__ - 
+✓ Phase 1 Complete: Document successfully transferred with AES encryption!
+2025-11-21 16:54:19 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:54:19 [INFO] __main__ -   PHASE 2: HYBRID ENCRYPTION (AES + RSA)
+2025-11-21 16:54:19 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:54:19 [INFO] __main__ - Created employment contract: D:\dacs3101\Project_E\documents\employment_contract.txt
+2025-11-21 16:54:19 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:19 [INFO] __main__ -   Per-Recipient Key Protection
+2025-11-21 16:54:19 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+1. Sara encrypts the contract specifically for Ahmed...
+2025-11-21 16:54:19 [INFO] __main__ -    - Generating fresh AES key for this document
+2025-11-21 16:54:19 [INFO] __main__ -    - Encrypting document with AES-256
+2025-11-21 16:54:19 [INFO] __main__ -    - Encrypting AES key with Ahmed's RSA public key
+2025-11-21 16:54:19 [INFO] __main__ - 
+2. Ahmed decrypts the contract...
+2025-11-21 16:54:19 [INFO] __main__ -    - Using his RSA private key to decrypt the AES key
+2025-11-21 16:54:19 [INFO] __main__ -    - Using the AES key to decrypt the document
+2025-11-21 16:54:19 [INFO] __main__ - 
+✓ Phase 2 Complete: Hybrid encryption successful!
+2025-11-21 16:54:19 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:19 [INFO] __main__ -   Security Test: Wrong Recipient
+2025-11-21 16:54:19 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+Attempting to decrypt with wrong recipient (Manager 1)...
+2025-11-21 16:54:19 [INFO] __main__ - ✓ Security working: This document is not intended for this recipient
+2025-11-21 16:54:19 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:54:19 [INFO] __main__ -   PHASE 3: DIGITAL SIGNATURES AND INTEGRITY VERIFICATION
+2025-11-21 16:54:19 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:54:19 [INFO] __main__ - Created certificate: D:\dacs3101\Project_E\documents\certificate.txt
+2025-11-21 16:54:19 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:19 [INFO] __main__ -   Document Signing Process
+2025-11-21 16:54:19 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+1. Sara signs the certificate...
+2025-11-21 16:54:19 [INFO] __main__ -    - Computing SHA-256 hash of the document
+2025-11-21 16:54:19 [INFO] __main__ -    - Signing the hash with Sara's RSA private key
+2025-11-21 16:54:19 [INFO] __main__ -    - Creating signature metadata with timestamp
+2025-11-21 16:54:19 [INFO] __main__ - 
+2. Verifying the signature...
+2025-11-21 16:54:19 [INFO] __main__ -    - Recomputing SHA-256 hash
+2025-11-21 16:54:19 [INFO] __main__ -    - Verifying signature with Sara's public key
+2025-11-21 16:54:19 [INFO] __main__ - 
+✓ Signature verified: Document is authentic and unmodified!
+2025-11-21 16:54:19 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:19 [INFO] __main__ -   Security Test: Tampering Detection
+2025-11-21 16:54:19 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+1. Attempting to verify tampered document...
+2025-11-21 16:54:19 [INFO] __main__ - ✓ Tampering detected successfully!
+2025-11-21 16:54:19 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:54:19 [INFO] __main__ -   PHASE 4: MULTI-SIGNATURE APPROVAL WORKFLOW
+2025-11-21 16:54:19 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:54:19 [INFO] __main__ - Created approval request: D:\dacs3101\Project_E\documents\budget_approval.txt
+2025-11-21 16:54:19 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:19 [INFO] __main__ -   Multi-Signature Process
+2025-11-21 16:54:19 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+1. Initializing multi-signature workflow...
+2025-11-21 16:54:19 [INFO] __main__ -    Required signers: manager1, manager2, manager3
+2025-11-21 16:54:19 [INFO] __main__ - 
+2. Collecting signatures from managers...
+2025-11-21 16:54:19 [INFO] __main__ - 
+   Signature 1/3: David Brown signing...
+2025-11-21 16:54:19 [INFO] __main__ -    → Signed successfully (1/3)
+2025-11-21 16:54:19 [INFO] __main__ - 
+   Signature 2/3: Emily Chen signing...
+2025-11-21 16:54:19 [INFO] __main__ -    → Signed successfully (2/3)
+2025-11-21 16:54:19 [INFO] __main__ - 
+   Signature 3/3: John Smith signing...
+2025-11-21 16:54:19 [INFO] __main__ -    → Signed successfully (3/3)
+2025-11-21 16:54:19 [INFO] __main__ - 
+   ✓ All required signatures collected!
+2025-11-21 16:54:19 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:19 [INFO] __main__ -   Verification of All Signatures
+2025-11-21 16:54:19 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+Verifying the complete signature chain...
+2025-11-21 16:54:19 [INFO] __main__ - 
+✓ Phase 4 Complete: All signatures verified!
+2025-11-21 16:54:19 [INFO] __main__ -   Document approved by all required managers
+2025-11-21 16:54:19 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:19 [INFO] __main__ -   Security Test: Unauthorized Signer
+2025-11-21 16:54:19 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+Attempting to add signature from unauthorized user (Sara)...
+2025-11-21 16:54:19 [INFO] __main__ - ✓ Security working: sara is not in the required signers list
+2025-11-21 16:54:19 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:54:19 [INFO] __main__ -   PHASE 5: COMPLETE INTEGRATED WORKFLOW
+2025-11-21 16:54:19 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:54:19 [INFO] __main__ - Created confidential document: D:\dacs3101\Project_E\documents\merger_brief.txt
+2025-11-21 16:54:19 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:19 [INFO] __main__ -   Complete Workflow: Sign + Encrypt + Send
+2025-11-21 16:54:19 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+1. Sara (CEO) signs the document...
+2025-11-21 16:54:19 [INFO] __main__ -    - Computing document hash
+2025-11-21 16:54:19 [INFO] __main__ -    - Creating digital signature
+2025-11-21 16:54:19 [INFO] __main__ - 
+2. Encrypting for specific recipient (Ahmed, Board Member)...
+2025-11-21 16:54:19 [INFO] __main__ -    - Generating fresh AES session key
+2025-11-21 16:54:19 [INFO] __main__ -    - Encrypting document with AES
+2025-11-21 16:54:19 [INFO] __main__ -    - Encrypting session key with Ahmed's public key
+2025-11-21 16:54:19 [INFO] __main__ - 
+3. Document package ready for secure transmission:
+2025-11-21 16:54:19 [INFO] __main__ -    ✓ Signed by: Sara Ahmed
+2025-11-21 16:54:19 [INFO] __main__ -    ✓ Encrypted for: Ahmed Ali
+2025-11-21 16:54:19 [INFO] __main__ -    ✓ Files: merger_brief.txt.enc, merger_brief.txt.key, merger_brief.txt.sig
+2025-11-21 16:54:19 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:19 [INFO] __main__ -   Recipient Side: Decrypt + Verify
+2025-11-21 16:54:19 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+4. Ahmed receives the package and verifies...
+2025-11-21 16:54:19 [INFO] __main__ -    - Decrypting with his private key
+2025-11-21 16:54:19 [INFO] __main__ -    - Verifying signature with Sara's public key
+2025-11-21 16:54:19 [INFO] __main__ -    - Checking document integrity
+2025-11-21 16:54:19 [INFO] __main__ - 
+✓ Phase 5 Complete: Full workflow successful!
+2025-11-21 16:54:19 [INFO] __main__ -   - Source authenticated (Sara)
+2025-11-21 16:54:19 [INFO] __main__ -   - Content integrity verified
+2025-11-21 16:54:19 [INFO] __main__ -   - Confidentiality maintained (encryption)
+2025-11-21 16:54:19 [INFO] __main__ -   - Non-repudiation ensured (digital signature)
+2025-11-21 16:54:19 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:54:19 [INFO] __main__ -   SECURITY TESTING: ATTACK SCENARIOS
+2025-11-21 16:54:19 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:54:19 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:19 [INFO] __main__ -   Testing: Man-in-the-Middle Attack
+2025-11-21 16:54:19 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:19 [INFO] __main__ - Scenario: Attacker intercepts and modifies encrypted document...
+2025-11-21 16:54:20 [INFO] __main__ - ✗ Attack succeeded: Tampered data accepted!
+2025-11-21 16:54:20 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:20 [INFO] __main__ -   Testing: Document Tampering Attack
+2025-11-21 16:54:20 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:20 [INFO] __main__ - Scenario: Attacker modifies signed document...
+2025-11-21 16:54:20 [INFO] __main__ - ✓ Attack prevented: Document modification detected!
+2025-11-21 16:54:20 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:20 [INFO] __main__ -   Testing: Unauthorized Recipient Attack
+2025-11-21 16:54:20 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:20 [INFO] __main__ - Scenario: Wrong recipient tries to decrypt document...
+2025-11-21 16:54:20 [INFO] __main__ - ✓ Attack prevented: Wrong recipient rejected!
+2025-11-21 16:54:20 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:20 [INFO] __main__ -   Testing: Replay Attack
+2025-11-21 16:54:20 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:20 [INFO] __main__ - Scenario: Attacker tries to replay/duplicate signatures...
+2025-11-21 16:54:20 [INFO] __main__ - ✓ Attack prevented: Duplicate signature rejected!
+2025-11-21 16:54:20 [INFO] __main__ - 
+----------------------------------------------------------------------
+2025-11-21 16:54:20 [INFO] __main__ -   Security Test Results
+2025-11-21 16:54:20 [INFO] __main__ - ----------------------------------------------------------------------
+
+2025-11-21 16:54:20 [INFO] __main__ - ✗ VULNERABLE: Man-in-the-Middle Attack
+2025-11-21 16:54:20 [INFO] __main__ - ✓ PROTECTED: Document Tampering Attack
+2025-11-21 16:54:20 [INFO] __main__ - ✓ PROTECTED: Unauthorized Recipient Attack
+2025-11-21 16:54:20 [INFO] __main__ - ✓ PROTECTED: Replay Attack
+2025-11-21 16:54:20 [INFO] __main__ - 
+======================================================================
+2025-11-21 16:54:20 [INFO] __main__ -   ALL DEMONSTRATIONS COMPLETED SUCCESSFULLY!
+2025-11-21 16:54:20 [INFO] __main__ - ======================================================================
+
+2025-11-21 16:54:21 [INFO] __main__ - 
+
+2025-11-21 16:54:21 [INFO] __main__ - ╔════════════════════════════════════════════════════════════════════╗
+2025-11-21 16:54:21 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:54:21 [INFO] __main__ - ║           DIGITAL DOCUMENT SIGNING AND VERIFICATION SYSTEM         ║
+2025-11-21 16:54:21 [INFO] __main__ - ║                        Complete Demonstration                      ║
+2025-11-21 16:54:21 [INFO] __main__ - ║                                                                    ║
+2025-11-21 16:54:21 [INFO] __main__ - ╚════════════════════════════════════════════════════════════════════╝
+2025-11-21 16:54:21 [INFO] __main__ - 
+Available Demos:
+2025-11-21 16:54:21 [INFO] __main__ -   1. User Registration & Key Generation
+2025-11-21 16:54:21 [INFO] __main__ -   2. Phase 1: Symmetric Encryption (AES)
+2025-11-21 16:54:21 [INFO] __main__ -   3. Phase 2: Hybrid Encryption (AES + RSA)
+2025-11-21 16:54:21 [INFO] __main__ -   4. Phase 3: Digital Signatures
+2025-11-21 16:54:21 [INFO] __main__ -   5. Phase 4: Multi-Signature Workflow
+2025-11-21 16:54:21 [INFO] __main__ -   6. Phase 5: Complete Integration
+2025-11-21 16:54:21 [INFO] __main__ -   7. Security Testing: Attack Scenarios
+2025-11-21 16:54:21 [INFO] __main__ -   8. Run All Demos
+2025-11-21 16:54:21 [INFO] __main__ -   9. Launch GUI Application
+2025-11-21 16:54:21 [INFO] __main__ -   0. Exit
